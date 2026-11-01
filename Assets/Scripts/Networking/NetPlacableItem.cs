@@ -25,11 +25,11 @@ namespace BugFreeProductions.VRClassroom
             Unsubscribe();
 
             // Despawn the object across the network using FishNet's NetworkObject
-            if (netObj != null && netObj.IsServer)
+            if (netObj != null && netObj.IsServerInitialized)
             {
                 netObj.Despawn();
             }
-            else if (InstanceFinder.IsServer)
+            else if (InstanceFinder.IsServerStarted)
             {
                 InstanceFinder.ServerManager.Despawn(gameObject);
             }

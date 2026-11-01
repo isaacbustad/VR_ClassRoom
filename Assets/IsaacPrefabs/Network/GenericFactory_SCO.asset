@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b921ce8fb29a1c24088af473b1deaad2, type: 3}
   m_Name: GenericFactory_SCO
   m_EditorClassIdentifier: 
-  factoryItem: {fileID: 4747423611790198303, guid: fcbe2e7280b1f6047b8eaaaef588a2a3, type: 3}
+  factoryItem: {fileID: 6764520004556177659, guid: 07b735ab94abbde498c415182d5bbe84, type: 3}

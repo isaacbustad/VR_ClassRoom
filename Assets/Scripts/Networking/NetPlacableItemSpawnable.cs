@@ -48,7 +48,7 @@ namespace BugFreeProductions.VRClassroom
         public virtual void ServerCmdRemoveItem()
         {
             // Ensure execution occurs on the server side
-            if (base.IsServer)
+            if (base.IsServerInitialized)
             {
                 // Despawn and destroy the network object across all clients using FishNet's ServerManager
                 base.ServerManager.Despawn(gameObject);

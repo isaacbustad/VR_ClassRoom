@@ -70,14 +70,7 @@ namespace BugFreeProductions.VRClassroom
             //RotateBody(aLookRot);
         }
 
-        /*protected virtual void PositionBody(Vector3 aGlobePos, float aHeight)
-        {
-            Vector3 nPos = aGlobePos;
-
-            nPos.y += aHeight / 2;
-            nPos.y += yBuff;
-            transform.position = nPos;
-        }*/
+        
 
         protected virtual void RotateBody(Quaternion aLookRot)
         {

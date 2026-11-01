@@ -9,7 +9,7 @@ using UnityEngine.UIElements;
 
 namespace BugFreeProductions.VRClassroom
 {
-    [RequireComponent(typeof(Rigidbody))]
+    
     public class PlacableFactoryItemBody : MonoBehaviour
     {
         // Vars
@@ -17,7 +17,7 @@ namespace BugFreeProductions.VRClassroom
         [SerializeField, Tooltip("Assign coliders in inspector to be enabled for placement finalization")] 
         protected List<Collider> bodColliders = new List<Collider>();
         
-        protected Rigidbody rb = null;
+        [SerializeField] protected Rigidbody rb = null;
 
 
         // safe area trigger
@@ -49,7 +49,7 @@ namespace BugFreeProductions.VRClassroom
         protected virtual void CollectVars()
         {
             rotHelper = new GameObject().transform;
-            rb = GetComponent<Rigidbody>();
+            //rb = GetComponent<Rigidbody>();
             safeArea = GetComponent<PlacableFactoryItemSafeArea>();
         }
 
@@ -128,32 +128,13 @@ namespace BugFreeProductions.VRClassroom
         // finalize / remove safe area trigger
         protected virtual void FinalizeSafeArea()
         {
-            /*if (safeArea == null)
-            {
-                safeArea = GetComponent<PlacableFactoryItemSafeArea>();
-            }*/
             safeArea.FinalizeSafeArea();
         }
         #endregion
 
-        public virtual void PositionAndRotateBody()
-        {
-            if (nPlaced != true)
-            {
-                PositionBody(transform.position);
-            }
-            
-            //RotateBody(aLookPos);
-            safeArea.PositionAndRotateBody(transform.position, height, CalcNewRot(transform.rotation.eulerAngles));
-        }
 
         #region Align Object to Point and Rotation
-        /*public virtual void PositionAndRotateBody(Vector3 aGlobePos, Vector3 aLookPos)
-        {
-            PositionBody(aGlobePos);
-            RotateBody(aLookPos);
-            safeArea.PositionAndRotateBody(aGlobePos, height, CalcNewRot(aLookPos));
-        }*/
+        
 
         public virtual void PositionAndRotateBody(Vector3 aGlobePos, Vector3 aLookPos, Vector3 aAdditionalRotation)
         {
