@@ -66,6 +66,7 @@ GameObject:
   - component: {fileID: 5027440429086286652}
   - component: {fileID: 393754159110001135}
   - component: {fileID: 2544067751882761906}
+  - component: {fileID: 7463227584473185499}
   m_Layer: 0
   m_Name: Chair Body
   m_TagString: Untagged
@@ -130,7 +131,7 @@ Rigidbody:
   m_UseGravity: 1
   m_IsKinematic: 0
   m_Interpolate: 0
-  m_Constraints: 0
+  m_Constraints: 112
   m_CollisionDetection: 0
 --- !u!114 &2544067751882761906
 MonoBehaviour:
@@ -261,6 +262,23 @@ MonoBehaviour:
   m_LimitAngularVelocity: 0
   m_MaxLinearVelocityDelta: 10
   m_MaxAngularVelocityDelta: 20
+--- !u!114 &7463227584473185499
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 351278486432429159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bafd06be765cefc4586e3ba5fbea4bb8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: BugFree.FishNet::BugFreeProductions.Networking.NetworkOrientation
+  _componentIndexCache: 255
+  _addedNetworkObject: {fileID: 2070151590546928369}
+  _networkObjectCache: {fileID: 0}
+  threshold: 0.001
+  splineUpdater: {fileID: 5547323518103807984}
 --- !u!1 &1842406530988206798
 GameObject:
   m_ObjectHideFlags: 0
@@ -907,6 +925,7 @@ GameObject:
   - component: {fileID: 6265593200992439983}
   - component: {fileID: 4037257158914773348}
   - component: {fileID: 2369441952690566371}
+  - component: {fileID: 5547323518103807984}
   m_Layer: 0
   m_Name: BodyVisuall
   m_TagString: Untagged
@@ -986,6 +1005,20 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &5547323518103807984
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8386274360947647096}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efc0663a14d25bf46aae5c9661f0a591, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: BugFree.Core::BugFreeProductions.Spatial.VisualSplineUpdater
+  physicalBodyTarget: {fileID: 3275284435402925263}
+  defaultTickDuration: 0.05
 --- !u!1 &8852344889455271574
 GameObject:
   m_ObjectHideFlags: 0

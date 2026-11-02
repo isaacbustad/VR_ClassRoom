@@ -139,7 +139,7 @@ namespace BugFreeProductions.VRClassroom
         {
             // If I am server we will disable the button component
             // find if the class exist on a server
-            bool isServer = NetGuestPermissionManager.Instance.IsServer;
+            bool isServer = NetGuestPermissionManager.Instance.IsServerInitialized;
                 
             guestCanEditBtn.GetComponent<Button>().enabled = isServer;
             

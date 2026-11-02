@@ -183,7 +183,9 @@ namespace BugFreeProductions.VRClassroom
 
                 // change body position
 
-                placableFactoryItem.PositionAndRotateBody(posRotHelperTF.position, transform.position, additionalRot/*, playerInputBridge.AdditionalRotation*/);
+                
+
+                placableFactoryItem.PositionAndRotateBody(posRotHelperTF.position, transform.position, additionalRot);
             }
 
         }

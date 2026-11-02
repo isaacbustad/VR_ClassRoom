@@ -104,9 +104,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 98b07c6e5ac5ab84aad1c7bdaa440234, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _componentIndexCache: 255
+  _componentIndexCache: 4
   _addedNetworkObject: {fileID: 2532206444782648033}
-  _networkObjectCache: {fileID: 0}
+  _networkObjectCache: {fileID: 2532206444782648033}
   trackedTf: {fileID: 6206204010543448519}
 --- !u!114 &8503087886796300321
 MonoBehaviour:
@@ -120,10 +120,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bafd06be765cefc4586e3ba5fbea4bb8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp-firstpass::BugFreeProductions.Networking.NetworkOrientation
-  _componentIndexCache: 255
+  _componentIndexCache: 5
   _addedNetworkObject: {fileID: 2532206444782648033}
-  _networkObjectCache: {fileID: 0}
+  _networkObjectCache: {fileID: 2532206444782648033}
   threshold: 0.001
+  splineUpdater: {fileID: 0}
 --- !u!1 &709916612341744860
 GameObject:
   m_ObjectHideFlags: 0
@@ -1432,9 +1433,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7a84ade2a06af2b418a4420dd1cd0350, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _componentIndexCache: 255
+  _componentIndexCache: 1
   _addedNetworkObject: {fileID: 2532206444782648033}
-  _networkObjectCache: {fileID: 0}
+  _networkObjectCache: {fileID: 2532206444782648033}
   toDisableLst:
   - {fileID: 6418722504461298389}
   localOnlyComponents:
@@ -1553,22 +1554,31 @@ MonoBehaviour:
   _spectatorInterpolation: 2
   _enableTeleport: 0
   _teleportThreshold: 1
-  <PrefabId>k__BackingField: 65535
+  <PrefabId>k__BackingField: 33
   <SpawnableCollectionId>k__BackingField: 0
   <AssetPathHash>k__BackingField: 17862640212971047204
   SceneId: 0
   SerializedTransformProperties:
     Position: {x: 0, y: 0, z: 0}
-    Rotation: {x: 0, y: 0, z: 0, w: 0}
-    Scale: {x: 0, y: 0, z: 0}
-    IsValid: 0
+    Rotation: {x: 0, y: 0, z: 0, w: 1}
+    Scale: {x: 1, y: 1, z: 1}
+    IsValid: 1
   <IsNested>k__BackingField: 0
-  WasActiveDuringEdit: 1
+  WasActiveDuringEdit: 0
   WasActiveDuringEdit_Set1: 1
   <ComponentIndex>k__BackingField: 0
   <PredictedSpawn>k__BackingField: {fileID: 0}
   <PredictedOwner>k__BackingField: {fileID: 0}
-  NetworkBehaviours: []
+  NetworkBehaviours:
+  - {fileID: 4731112941524607991}
+  - {fileID: 3249378409877374564}
+  - {fileID: 6475453897503613415}
+  - {fileID: 1382377855782219691}
+  - {fileID: 2102615134286863008}
+  - {fileID: 8503087886796300321}
+  - {fileID: 39817552003285022}
+  - {fileID: 8911837309712902922}
+  - {fileID: 2441282878141665646}
   InitializedParentNetworkBehaviour: {fileID: 0}
   InitializedNestedNetworkObjects: []
   RuntimeParentNetworkBehaviour: {fileID: 0}
@@ -1579,7 +1589,7 @@ MonoBehaviour:
   _initializeOrder: 0
   _preventDespawnOnDisconnect: 0
   _defaultDespawnType: 0
-  _initializedTimestamp: 0
+  _initializedTimestamp: -8584080414970275454
 --- !u!114 &4731112941524607991
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1592,10 +1602,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bafd06be765cefc4586e3ba5fbea4bb8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp-firstpass::BugFreeProductions.Networking.NetworkOrientation
-  _componentIndexCache: 255
+  _componentIndexCache: 0
   _addedNetworkObject: {fileID: 2532206444782648033}
-  _networkObjectCache: {fileID: 0}
+  _networkObjectCache: {fileID: 2532206444782648033}
   threshold: 0.001
+  splineUpdater: {fileID: 0}
 --- !u!1 &6381789613821486099
 GameObject:
   m_ObjectHideFlags: 0
@@ -1700,9 +1711,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 98b07c6e5ac5ab84aad1c7bdaa440234, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _componentIndexCache: 255
+  _componentIndexCache: 2
   _addedNetworkObject: {fileID: 2532206444782648033}
-  _networkObjectCache: {fileID: 0}
+  _networkObjectCache: {fileID: 2532206444782648033}
   trackedTf: {fileID: 2098579027137247024}
 --- !u!114 &1382377855782219691
 MonoBehaviour:
@@ -1716,10 +1727,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bafd06be765cefc4586e3ba5fbea4bb8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp-firstpass::BugFreeProductions.Networking.NetworkOrientation
-  _componentIndexCache: 255
+  _componentIndexCache: 3
   _addedNetworkObject: {fileID: 2532206444782648033}
-  _networkObjectCache: {fileID: 0}
+  _networkObjectCache: {fileID: 2532206444782648033}
   threshold: 0.001
+  splineUpdater: {fileID: 0}
 --- !u!1 &6689302347644141213
 GameObject:
   m_ObjectHideFlags: 0
@@ -1825,9 +1837,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 98b07c6e5ac5ab84aad1c7bdaa440234, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _componentIndexCache: 255
+  _componentIndexCache: 6
   _addedNetworkObject: {fileID: 2532206444782648033}
-  _networkObjectCache: {fileID: 0}
+  _networkObjectCache: {fileID: 2532206444782648033}
   trackedTf: {fileID: 3448936369443560203}
 --- !u!114 &8911837309712902922
 MonoBehaviour:
@@ -1841,10 +1853,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bafd06be765cefc4586e3ba5fbea4bb8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp-firstpass::BugFreeProductions.Networking.NetworkOrientation
-  _componentIndexCache: 255
+  _componentIndexCache: 7
   _addedNetworkObject: {fileID: 2532206444782648033}
-  _networkObjectCache: {fileID: 0}
+  _networkObjectCache: {fileID: 2532206444782648033}
   threshold: 0.001
+  splineUpdater: {fileID: 0}
 --- !u!1 &7185785145849111949
 GameObject:
   m_ObjectHideFlags: 0
@@ -2997,9 +3010,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fd7cc42d96c6f774c92645030c77d694, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _componentIndexCache: 255
+  _componentIndexCache: 8
   _addedNetworkObject: {fileID: 2532206444782648033}
-  _networkObjectCache: {fileID: 0}
+  _networkObjectCache: {fileID: 2532206444782648033}
   itemFactory: {fileID: 11400000, guid: 6c8e106cde277874e8878010bd60b4ff, type: 2}
 --- !u!114 &3348632843747472733
 MonoBehaviour:

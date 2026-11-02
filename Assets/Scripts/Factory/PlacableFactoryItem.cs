@@ -35,8 +35,8 @@ namespace BugFreeProductions.VRClassroom
         protected virtual void CollectVars()
         {
             // get and default Rigidbody
-            rb = GetComponent<Rigidbody>();
-            rb.freezeRotation = true;
+            // rb = GetComponent<Rigidbody>();
+            // rb.freezeRotation = true;
 
             // collect bodyScript
             body = GetComponent<PlacableFactoryItemBody>();
