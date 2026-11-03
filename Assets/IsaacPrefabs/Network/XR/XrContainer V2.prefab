@@ -124,7 +124,7 @@ MonoBehaviour:
   _addedNetworkObject: {fileID: 2532206444782648033}
   _networkObjectCache: {fileID: 2532206444782648033}
   threshold: 0.001
-  splineUpdater: {fileID: 0}
+  orientationReconciliation: {fileID: 0}
 --- !u!1 &709916612341744860
 GameObject:
   m_ObjectHideFlags: 0
@@ -1589,7 +1589,7 @@ MonoBehaviour:
   _initializeOrder: 0
   _preventDespawnOnDisconnect: 0
   _defaultDespawnType: 0
-  _initializedTimestamp: -8584080414970275454
+  _initializedTimestamp: -8584079378372771659
 --- !u!114 &4731112941524607991
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1606,7 +1606,7 @@ MonoBehaviour:
   _addedNetworkObject: {fileID: 2532206444782648033}
   _networkObjectCache: {fileID: 2532206444782648033}
   threshold: 0.001
-  splineUpdater: {fileID: 0}
+  orientationReconciliation: {fileID: 0}
 --- !u!1 &6381789613821486099
 GameObject:
   m_ObjectHideFlags: 0
@@ -1731,7 +1731,7 @@ MonoBehaviour:
   _addedNetworkObject: {fileID: 2532206444782648033}
   _networkObjectCache: {fileID: 2532206444782648033}
   threshold: 0.001
-  splineUpdater: {fileID: 0}
+  orientationReconciliation: {fileID: 0}
 --- !u!1 &6689302347644141213
 GameObject:
   m_ObjectHideFlags: 0
@@ -1857,7 +1857,7 @@ MonoBehaviour:
   _addedNetworkObject: {fileID: 2532206444782648033}
   _networkObjectCache: {fileID: 2532206444782648033}
   threshold: 0.001
-  splineUpdater: {fileID: 0}
+  orientationReconciliation: {fileID: 0}
 --- !u!1 &7185785145849111949
 GameObject:
   m_ObjectHideFlags: 0
