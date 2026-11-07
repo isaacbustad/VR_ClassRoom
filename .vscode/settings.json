@@ -56,5 +56,24 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "VR_ClassRoom.slnx"
+    "dotnet.defaultSolution": "VR_ClassRoom.slnx",
+
+
+    // Turn off inline AI completions and suggestions globally
+    "editor.inlineSuggest.enabled": false,
+    
+    // Disable GitHub Copilot experimental/automatic integrations
+    "github.copilot.enable": {
+        "*": false
+    },
+
+    // Hide AI chat and copilot icons from the UI / status bar
+    "chat.commandCenter.enabled": false,
+    "github.copilot.advanced": {},
+
+    // Cut down telemetry and background noise while you're at it
+    "telemetry.telemetryLevel": "off",
+    "update.mode": "none"
+
+    
 }

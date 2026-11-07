@@ -1,8 +1,9 @@
 {
   "dependencies": {
-    "com.bugfreeproductionslibrary": "file:../../SharedPackages/BugFreeProductionsLibrary",
     "com.bugfreeproductionsfishnetlibrary": "file:../../SharedPackages/BugFreeProductionsFishNetLibrary",
+    "com.bugfreeproductionslibrary": "file:../../SharedPackages/BugFreeProductionsLibrary",
     "com.bugfreeproductionsvrlibrary": "file:../../SharedPackages/BugFreeProductionsVRLibrary",
+    "com.gamebayoumy.zed-unity": "https://github.com/GameBayoumy/zed-unity.git?path=/packages/com.gamebayoumy.zed-unity",
     "com.meta.xr.sdk.all": "72.0.0",
     "com.unity.collab-proxy": "2.11.4",
     "com.unity.feature.development": "1.0.2",

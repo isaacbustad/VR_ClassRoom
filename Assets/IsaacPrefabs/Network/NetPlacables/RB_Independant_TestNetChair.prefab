@@ -280,7 +280,8 @@ MonoBehaviour:
   _addedNetworkObject: {fileID: 2070151590546928369}
   _networkObjectCache: {fileID: 0}
   threshold: 0.001
-  orientationReconciliation: {fileID: 4751446720061134572}
+  orientationReconciliation: {fileID: 8426928791535426676}
+  rb: {fileID: 393754159110001135}
 --- !u!114 &3912750929240345893
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -307,7 +308,6 @@ GameObject:
   - component: {fileID: 1037408844895062167}
   - component: {fileID: 6590236492065119984}
   - component: {fileID: 7346013759866790286}
-  - component: {fileID: 987162449843365980}
   m_Layer: 0
   m_Name: BodyVisuall (1)
   m_TagString: Untagged
@@ -387,21 +387,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!114 &987162449843365980
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 718467330543451692}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 33dbc205976d2ea43be913ccd109661d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: BugFree.Core::BugFreeProductions.Spatial.OrientationReconciliation
-  physicalBodyTarget: {fileID: 3275284435402925263}
-  defaultTickDuration: 0.05
-  catchUpSpeed: 15
 --- !u!1 &1842406530988206798
 GameObject:
   m_ObjectHideFlags: 0
@@ -1048,7 +1033,7 @@ GameObject:
   - component: {fileID: 6265593200992439983}
   - component: {fileID: 4037257158914773348}
   - component: {fileID: 2369441952690566371}
-  - component: {fileID: 4751446720061134572}
+  - component: {fileID: 8426928791535426676}
   m_Layer: 0
   m_Name: BodyVisuall
   m_TagString: Untagged
@@ -1128,7 +1113,7 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!114 &4751446720061134572
+--- !u!114 &8426928791535426676
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1140,9 +1125,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 33dbc205976d2ea43be913ccd109661d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: BugFree.Core::BugFreeProductions.Spatial.OrientationReconciliation
-  physicalBodyTarget: {fileID: 3275284435402925263}
-  defaultTickDuration: 0.05
-  catchUpSpeed: 15
+  defaultTickDuration: 0.033
+  targetTF: {fileID: 3275284435402925263}
 --- !u!1 &8852344889455271574
 GameObject:
   m_ObjectHideFlags: 0
